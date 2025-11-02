@@ -1,0 +1,17 @@
+{
+  "is_dark_mode": false,
+  "language": "fr",
+  "chosen_parent_dir": "D:\\Coding\\compta_app_react",
+  "current_accounts": [
+    "Compte Courant",
+    "Revolut"
+  ],
+  "savings_accounts": [
+    "Livret A",
+    "Livret Jeune",
+    "test"
+  ],
+  "selected_current_account": "Compte Courant",
+  "selected_savings_account": "Livret A",
+  "save_location": "D:\\Coding\\compta_app_react"
+}
